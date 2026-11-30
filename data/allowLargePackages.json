@@ -8,6 +8,9 @@
   "@belife/belife-bim-air": {
     "version": "*"
   },
+  "@chatcode/chatcode-cli":{
+    "version":"*"
+  },
   "@code-yeongyu/comment-checker": {
     "version": "*"
   },
