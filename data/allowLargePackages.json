@@ -334,5 +334,8 @@
   },
   "yumi-ai": {
     "version": "*"
+  },
+  "@chatcode/chatcode-cli": {
+    "version":"*"
   }
 }
