@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.355.0 (2026-12-04)
+
+* feat: Add @chatcode/chatcode-cli to allowLargePackages.json (#658) ([9e5944c](https://github.com/cnpm/unpkg-white-list/commit/9e5944c)), closes [#658](https://github.com/cnpm/unpkg-white-list/issues/658)
+* feat: add emojibase-data to allowPackages (#655) ([2f3e7e3](https://github.com/cnpm/unpkg-white-list/commit/2f3e7e3)), closes [#655](https://github.com/cnpm/unpkg-white-list/issues/655)
+* feat: add lb-led-fonts to allowPackages (#660) ([88e6620](https://github.com/cnpm/unpkg-white-list/commit/88e6620)), closes [#660](https://github.com/cnpm/unpkg-white-list/issues/660)
+
 ## 1.354.0 (2026-11-22)
 
 * feat: add yumi-ai to allowLargePackages (#652) ([c319747](https://github.com/cnpm/unpkg-white-list/commit/c319747)), closes [#652](https://github.com/cnpm/unpkg-white-list/issues/652)
