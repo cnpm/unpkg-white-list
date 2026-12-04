@@ -8891,6 +8891,9 @@
   "lazysizes": {
     "version": "*"
   },
+  "lb-led-fonts": {
+    "version": "*"
+  },
   "lcov-parse": {
     "version": "*"
   },
