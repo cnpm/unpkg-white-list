@@ -668,6 +668,9 @@
   "@okee-uikit/m-react": {
     "version": "*"
   },
+  "@oliverchen12318/progress-report-widget": {
+    "version": "*"
+  },
   "@opd/g2plot-react": {
     "version": "*"
   },
