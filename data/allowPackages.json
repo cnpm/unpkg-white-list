@@ -18458,6 +18458,18 @@
   "xiaochuan-source-dev": {
     "version": "*"
   },
+  "xiaokuihua-engine-chess": {
+    "version": "*"
+  },
+  "xiaokuihua-engine-go": {
+    "version": "*"
+  },
+  "xiaokuihua-engine-gomoku": {
+    "version": "*"
+  },
+  "xiaokuihua-engine-xiangqi": {
+    "version": "*"
+  },
   "xima": {
     "version": "*"
   },
