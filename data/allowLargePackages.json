@@ -8,8 +8,8 @@
   "@belife/belife-bim-air": {
     "version": "*"
   },
-  "@chatcode/chatcode-cli":{
-    "version":"*"
+  "@chatcode/chatcode-cli": {
+    "version": "*"
   },
   "@code-yeongyu/comment-checker": {
     "version": "*"
@@ -30,6 +30,21 @@
     "version": "*"
   },
   "@guandata/guanvis": {
+    "version": "*"
+  },
+  "@lingee-ai/lingee-cli-darwin-arm64": {
+    "version": "*"
+  },
+  "@lingee-ai/lingee-cli-darwin-x64": {
+    "version": "*"
+  },
+  "@lingee-ai/lingee-cli-linux-arm64": {
+    "version": "*"
+  },
+  "@lingee-ai/lingee-cli-linux-x64": {
+    "version": "*"
+  },
+  "@lingee-ai/lingee-cli-win32-x64": {
     "version": "*"
   },
   "@mapnik/core-darwin-arm64": {
