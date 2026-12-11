@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.358.0 (2026-12-11)
+
+* feat(allowLargePackages): add @lingee-ai/lingee-cli platform packages (#663) ([49b8686](https://github.com/cnpm/unpkg-white-list/commit/49b8686)), closes [#663](https://github.com/cnpm/unpkg-white-list/issues/663)
+
 ## 1.357.0 (2026-12-11)
 
 * feat: allow xiaokuihua board analysis engines and full-network builds (#661) ([01cbf6e](https://github.com/cnpm/unpkg-white-list/commit/01cbf6e)), closes [#661](https://github.com/cnpm/unpkg-white-list/issues/661)
