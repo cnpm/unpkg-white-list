@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.357.0 (2026-12-11)
+
+* feat: allow xiaokuihua board analysis engines and full-network builds (#661) ([01cbf6e](https://github.com/cnpm/unpkg-white-list/commit/01cbf6e)), closes [#661](https://github.com/cnpm/unpkg-white-list/issues/661)
+
 ## 1.356.0 (2026-12-09)
 
 * feat: add `@deveco-test/deveco-harness` to allowLargePackages (#662) ([fde959f](https://github.com/cnpm/unpkg-white-list/commit/fde959f)), closes [#662](https://github.com/cnpm/unpkg-white-list/issues/662)
