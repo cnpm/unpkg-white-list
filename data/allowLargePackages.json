@@ -20,6 +20,9 @@
   "@comate/zulu": {
     "version": "*"
   },
+  "@deveco-test/deveco-harness": {
+    "version": "*"
+  },
   "@dptech-corp/bohr-cli": {
     "version": "*"
   },

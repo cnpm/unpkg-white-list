@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.356.0 (2026-12-09)
+
+* feat: add `@deveco-test/deveco-harness` to allowLargePackages (#662) ([fde959f](https://github.com/cnpm/unpkg-white-list/commit/fde959f)), closes [#662](https://github.com/cnpm/unpkg-white-list/issues/662)
+
 ## 1.355.0 (2026-12-04)
 
 * feat: Add @chatcode/chatcode-cli to allowLargePackages.json (#658) ([9e5944c](https://github.com/cnpm/unpkg-white-list/commit/9e5944c)), closes [#658](https://github.com/cnpm/unpkg-white-list/issues/658)
