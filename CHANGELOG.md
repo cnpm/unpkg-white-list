@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.359.0 (2026-12-15)
+
+* feat: add @silurus/ooxml to allowPackages (#664) ([2140a86](https://github.com/cnpm/unpkg-white-list/commit/2140a86)), closes [#664](https://github.com/cnpm/unpkg-white-list/issues/664)
+
 ## 1.358.0 (2026-12-11)
 
 * feat(allowLargePackages): add @lingee-ai/lingee-cli platform packages (#663) ([49b8686](https://github.com/cnpm/unpkg-white-list/commit/49b8686)), closes [#663](https://github.com/cnpm/unpkg-white-list/issues/663)
