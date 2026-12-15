@@ -785,6 +785,9 @@
   "@sigma/node-piechart": {
     "version": "*"
   },
+  "@silurus/ooxml": {
+    "version": "*"
+  },
   "@silverage/table-custom": {
     "version": "*"
   },
