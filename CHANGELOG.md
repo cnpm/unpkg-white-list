@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.360.0 (2026-12-16)
+
+* feat: add dsh-hearth to allowPackages (#665) ([fcabc53](https://github.com/cnpm/unpkg-white-list/commit/fcabc53)), closes [#665](https://github.com/cnpm/unpkg-white-list/issues/665)
+
 ## 1.359.0 (2026-12-15)
 
 * feat: add @silurus/ooxml to allowPackages (#664) ([2140a86](https://github.com/cnpm/unpkg-white-list/commit/2140a86)), closes [#664](https://github.com/cnpm/unpkg-white-list/issues/664)
