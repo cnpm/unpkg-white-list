@@ -4607,6 +4607,9 @@
   "dsbridge": {
     "version": "*"
   },
+  "dsh-hearth": {
+    "version": "*"
+  },
   "dsv-loader": {
     "version": "*"
   },
